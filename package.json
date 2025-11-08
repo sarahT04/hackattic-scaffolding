@@ -1,0 +1,22 @@
+{
+  "name": "hackattic-scaffolding",
+  "version": "1.0.0",
+  "description": "CLI scaffolder for HackAttic challenge templates",
+  "type": "commonjs",
+  "bin": {
+    "scaffold-hackattic": "./bin.js"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "starter"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "scripts": {
+    "test": "echo no tests"
+  }
+}
